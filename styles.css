@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Limelight", sans-serif;
+    color: white;
+    background: #343434;
+}
+.container{
+    width: 26%;
+
+}
+
+.card{
+    border-radius: 50px;
+    background: #343434;
+    box-shadow: 8px 8px 16px #2c2c2c, -8px -8px 16px #3c3c3c;
+
+    padding: 3%;
+    text-align: center;
+}
+
+.card h4{
+    font-size: 4rem;
+    font-weight: 400;
+    margin: 1rem 0;
+}
+
+img #icon{
+    width: 20%;
+}
+
+h6 #weather{
+    text-transform: capitalize;
+}
+
+button.refresh{
+    display: block;
+    width: 100px;
+    margin: 10px auto;
+    background: transparent;
+    border: 0;
+    color: #9c9c9d;
+    font-size: 30px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 8px 8px 16px #2c2c2c, -8px -8px 16px #3c3c3c;
+}
+
+button.refresh:hover{
+    box-shadow: inset 10px 4pc 10pc, inset 5px 5px 18px black;
+}
